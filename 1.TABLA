@@ -1,0 +1,16 @@
+<html>
+  <body>
+  <title>Primera Página con tabla</title>
+   <¡autor:Wendi>
+  </head>
+  <body BGCOLOR="RED">
+ <HR WIDTH=40% SIZE=10% COLOR="BLUE">
+ <H6>EL TAMAÑO DE LETRA MAS PEQUEÑA DE LAS ETIQUETAS</H6></S>
+ <Hr ALIGN=LEFT width=50% size=5% color="Black">
+ <H2>VA A CAMBIAR EL TAMAÑO</H4>
+ <Hr ALIGN=center width=30% size=10% color="green">
+ </P><PRE><CENTER> ESTE TEXTO SE VERA DE LA MISMA MANERA COMO APARECE</H2><H1> 
+ EN LOS FORMATOS ESTABLECIDOS DENTRO DE LA PÀGINA WEB
+ QUE HE DESARROLLADO CON EL GRUPO DE CLASE DE ESTE DÌA.
+ </HTML>
+ </BODY>
